@@ -1,4 +1,4 @@
-# Hello, world!  👋
+# Hello, world  👋
 
 I'm a chemical engineer who spent ten years designing and permitting NYC construction and land-development projects, and now I build software for the built environment.
 
